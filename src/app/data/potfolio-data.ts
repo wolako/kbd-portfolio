@@ -39,7 +39,7 @@ export const PROFILE = {
   phone: '+228 90 47 88 14',
   linkedin: 'https://linkedin.com/in/koffi-benoît-dzahini',
   availability: 'Disponible',
-  cvFile: 'assets/cv/CV_Koffi_Benoit_dzahini.pdf',
+  cvFile: 'assets/cv/CV_Koffi_Benoit_Dzahini.pdf',
 };
 
 export const STAT_WIDGETS = [
@@ -94,7 +94,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     path: '~/supervision-deploiement',
     label: 'Déploiement & Supervision',
-    items: ['Docker', 'Nginx', 'VPS Linux (Ubuntu)'],
+    items: ['Docker', 'Nginx', 'VPS Linux (Ubuntu)', 'GitLab CI/CD'],
     lab: ['Prometheus, Grafana', 'Cacti (SNMP, RRDTool)'],
   },
   {
@@ -105,7 +105,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'Node.js / Express (API REST)',
       'JavaScript, HTML & CSS',
       'MySQL / PostgreSQL / Prisma ORM',
-      'Git / GitHub',
+      'Git / GitHub / GitLab',
       'Développement assisté par IA (Claude Code)',
     ],
     lab: ['Python (en progression)'],
@@ -143,7 +143,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     org: 'CAMINFO — prestataire de services informatiques',
     period: 'Février 2022 — Mars 2024',
     bullets: [
-      "Support et maintenance sur le terrain, sur site et à distance, auprès d'entreprises clientes de 10 à 20 employés, avec des serveurs Ubuntu et un serveur Windows Server 2019 chez un client.",
+      "Support et maintenance sur le terrain, sur site et à distance, auprès d'entreprises clientes de 20 à 30 employés, avec des serveurs Ubuntu et un serveur Windows Server 2019 chez un client.",
       "Besoin de centraliser les utilisateurs et les accès chez un client → installation d'Active Directory (utilisateurs, groupes, unités d'organisation, GPO) et mise en place des partages de fichiers → comptes et accès aux ressources centralisés.",
       "Client ne parvenant pas à se connecter à ses ressources → assistance de l'utilisateur pour la connexion → connexion établie et accès à ses ressources.",
       "Configuration et maintenance des serveurs ; configuration et gestion de routeurs, switchs et pare-feux ; maintien en conditions opérationnelles des infrastructures clients.",
@@ -159,7 +159,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       "Connexion de clients à améliorer → redémarrage ciblé de serveurs, routeurs et équipements → connexion améliorée.",
       "Techniciens en intervention chez un client ou sur un site de la société, besoin d'aide pour configurer un équipement réseau → assistance par téléphone → équipement configuré.",
       "Premiers dépannages et suivi des incidents réseau ; assistance téléphonique aux clients pour diagnostiquer et résoudre leurs problèmes de connexion.",
-      "Configuration et maintenance de routeurs MikroTik"
+      "Configuration et maintenance de routeurs et switchs MikroTik ; administration d'un serveur Ubuntu.",
     ],
   },
   {
@@ -168,10 +168,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Mars 2017 — Mai 2017',
     bullets: [
       "Câblage et configuration d'équipements réseau (routeurs, switchs, serveurs).",
-      "Accès sécurisés SSH, règles de pare-feu IPTables",
-      "Configuration des serveurs web Apache et Nginx.",
+      "Accès sécurisés SSH, règles de pare-feu IPTables, serveurs web Apache et Nginx.",
       "Formation d'apprenants aux outils Microsoft Office.",
-      "Maintenance d'ordinateurs."
+      "Maintenance d'ordinateurs.",
     ],
   },
   {
@@ -203,7 +202,7 @@ export const PROJECTS: ProjectItem[] = [
     status: 'live',
     tagline: 'Réservation de billets de bus — en ligne, lancement en pause',
     description:
-      "Application web de réservation de trajets en bus au Togo, développée pour un porteur de projet et mise en ligne ; le lancement commercial est actuellement en pause. Les compagnies publient leurs trajets (dates, tarifs, sièges disponibles) ; les clients choisissent leur siège et achètent leur billet en ligne via un paiement sécurisé (CinetPay). Tableaux de bord pour les compagnies et l'administration.",
+      "Application web de réservation de trajets en bus au Togo, développée pour un porteur de projet et mise en ligne ; le lancement commercial est actuellement en pause. Les compagnies publient leurs trajets (dates, tarifs, sièges disponibles) ; les clients choisissent leur siège et achètent leur billet en ligne via un paiement sécurisé (FedaPay). Tableaux de bord pour les compagnies et l'administration.",
     stack: ['Angular', 'Node.js', 'Express', 'PostgreSQL', 'SQL natif'],
     link: 'https://emozozo.com/',
     linkLabel: 'Visiter le site',
